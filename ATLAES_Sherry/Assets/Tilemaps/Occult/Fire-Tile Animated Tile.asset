@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13b75c95f34a00d4e8c04f76b73312e6, type: 3}
+  m_Name: Fire-Tile Animated Tile
+  m_EditorClassIdentifier: 
+  m_AnimatedSprites:
+  - {fileID: 4117029481007241595, guid: d2a51aed3ab69804582e035239771b01, type: 3}
+  - {fileID: 6214300981298579379, guid: d2a51aed3ab69804582e035239771b01, type: 3}
+  - {fileID: -4150659243144060543, guid: d2a51aed3ab69804582e035239771b01, type: 3}
+  - {fileID: -7174954105050082036, guid: d2a51aed3ab69804582e035239771b01, type: 3}
+  - {fileID: 2960901670454471592, guid: d2a51aed3ab69804582e035239771b01, type: 3}
+  - {fileID: -7928491883767487181, guid: d2a51aed3ab69804582e035239771b01, type: 3}
+  - {fileID: 1739671236420177291, guid: d2a51aed3ab69804582e035239771b01, type: 3}
+  - {fileID: -8602365879657696269, guid: d2a51aed3ab69804582e035239771b01, type: 3}
+  m_MinSpeed: 8
+  m_MaxSpeed: 8
+  m_AnimationStartTime: 0
+  m_AnimationStartFrame: 0
+  m_TileColliderType: 2

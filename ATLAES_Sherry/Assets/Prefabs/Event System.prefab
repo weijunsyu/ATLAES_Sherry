@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &202416434500155025
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3713212418526167967}
+  - component: {fileID: 1613349459177036074}
+  - component: {fileID: 1359504730001371478}
+  m_Layer: 0
+  m_Name: Event System
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3713212418526167967
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 202416434500155025}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1613349459177036074
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 202416434500155025}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76c392e42b5098c458856cdf6ecaaaa1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_FirstSelected: {fileID: 0}
+  m_sendNavigationEvents: 1
+  m_DragThreshold: 10
+--- !u!114 &1359504730001371478
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 202416434500155025}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01614664b831546d2ae94a42149d80ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_MoveRepeatDelay: 0.5
+  m_MoveRepeatRate: 0.1
+  m_ActionsAsset: {fileID: -944628639613478452, guid: 966b23dfeeeb61c439e5cdec723ea66f,
+    type: 3}
+  m_PointAction: {fileID: 1004950477667938240, guid: 966b23dfeeeb61c439e5cdec723ea66f,
+    type: 3}
+  m_MoveAction: {fileID: 8378924802007124547, guid: 966b23dfeeeb61c439e5cdec723ea66f,
+    type: 3}
+  m_SubmitAction: {fileID: 2660784374875273304, guid: 966b23dfeeeb61c439e5cdec723ea66f,
+    type: 3}
+  m_CancelAction: {fileID: 4005221222431925548, guid: 966b23dfeeeb61c439e5cdec723ea66f,
+    type: 3}
+  m_LeftClickAction: {fileID: -4188775104901200505, guid: 966b23dfeeeb61c439e5cdec723ea66f,
+    type: 3}
+  m_MiddleClickAction: {fileID: 2651276341703707208, guid: 966b23dfeeeb61c439e5cdec723ea66f,
+    type: 3}
+  m_RightClickAction: {fileID: -7963744550986315660, guid: 966b23dfeeeb61c439e5cdec723ea66f,
+    type: 3}
+  m_ScrollWheelAction: {fileID: -1257620352227324712, guid: 966b23dfeeeb61c439e5cdec723ea66f,
+    type: 3}
+  m_TrackedDevicePositionAction: {fileID: 7413549987372547545, guid: 966b23dfeeeb61c439e5cdec723ea66f,
+    type: 3}
+  m_TrackedDeviceOrientationAction: {fileID: 3554628390389031679, guid: 966b23dfeeeb61c439e5cdec723ea66f,
+    type: 3}
+  m_DeselectOnBackgroundClick: 1
+  m_PointerBehavior: 0

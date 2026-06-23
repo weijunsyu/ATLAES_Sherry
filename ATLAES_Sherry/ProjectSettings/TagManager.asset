@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Gameplay Contrast Layer
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Characters
+  - Player
+  - Tilemap Collidable
+  - Environment
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Environment Background
+    uniqueID: 500289879
+    locked: 0
+  - name: Environment Neutral
+    uniqueID: 4000515361
+    locked: 0
+  - name: Characters
+    uniqueID: 3783905147
+    locked: 0
+  - name: Player
+    uniqueID: 3655718131
+    locked: 0
+  - name: Environment Foreground
+    uniqueID: 2607452921
+    locked: 0
+  - name: UI
+    uniqueID: 3766395751
+    locked: 0

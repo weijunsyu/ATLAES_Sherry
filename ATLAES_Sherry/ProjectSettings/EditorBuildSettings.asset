@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/(0) Main Menu (Startup Scene).unity
+    guid: 23cf8c3c17eba6a4eb00a81ae112411e
+  - enabled: 1
+    path: Assets/Scenes/(1) Singleplayer Menu.unity
+    guid: 0b1b700ef8ff5e04aa7a8486fc401fdb
+  - enabled: 1
+    path: Assets/Scenes/(2) Multiplayer Menu.unity
+    guid: 17a80a41f74fd084cafb606cca356e14
+  - enabled: 1
+    path: Assets/Scenes/(3) Options Menu.unity
+    guid: 92cb08ab05e31c042a86a520ee04aecf
+  - enabled: 1
+    path: Assets/Scenes/(4) Classic.unity
+    guid: 44200c193876a744599208d3d1230b58
+  - enabled: 1
+    path: Assets/Scenes/(5) Boxed.unity
+    guid: bcdd68686451beb4ca116b674b1e8374
+  - enabled: 1
+    path: Assets/Scenes/(6) Islands.unity
+    guid: 2e4a94809dc966646b12ef4a24651e46
+  - enabled: 1
+    path: Assets/Scenes/(7) Platforms.unity
+    guid: 67c20cfad24a35143b40c8da05823a7d
+  - enabled: 1
+    path: Assets/Scenes/(8) Intro Level (Tutorial).unity
+    guid: 7d504b8018418a54daf069366769e5a9
+  m_configObjects:
+    com.unity.input.settings: {fileID: 11400000, guid: ae796748650aa414fb40af321ba025d0,
+      type: 2}
